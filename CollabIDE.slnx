@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CollabIDE.Client/CollabIDE.Client.csproj" />
+  <Project Path="CollabIDE.Server/CollabIDE.Server.csproj" />
+  <Project Path="CollabIDE.Shared/CollabIDE.Shared.csproj" />
+</Solution>

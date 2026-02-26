@@ -1,0 +1,180 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Nuri\\Desktop\\CodeCord\\CodeCordApi\\CollabIDE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D915410E-368A-A817-C4E5-259D397ECE50}|CollabIDE.Server\\CollabIDE.Server.csproj|c:\\users\\nuri\\desktop\\codecord\\codecordapi\\collabide\\collabide.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D915410E-368A-A817-C4E5-259D397ECE50}|CollabIDE.Server\\CollabIDE.Server.csproj|solutionrelative:collabide.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D915410E-368A-A817-C4E5-259D397ECE50}|CollabIDE.Server\\CollabIDE.Server.csproj|c:\\users\\nuri\\desktop\\codecord\\codecordapi\\collabide\\collabide.server\\server_log.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{D915410E-368A-A817-C4E5-259D397ECE50}|CollabIDE.Server\\CollabIDE.Server.csproj|solutionrelative:collabide.server\\server_log.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B35BF07-C168-B1FE-46FA-EBD29EFCFEE7}|CollabIDE.Client\\CollabIDE.Client.csproj|c:\\users\\nuri\\desktop\\codecord\\codecordapi\\collabide\\collabide.client\\mainwindow.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{6B35BF07-C168-B1FE-46FA-EBD29EFCFEE7}|CollabIDE.Client\\CollabIDE.Client.csproj|solutionrelative:collabide.client\\mainwindow.axaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D915410E-368A-A817-C4E5-259D397ECE50}|CollabIDE.Server\\CollabIDE.Server.csproj|c:\\users\\nuri\\desktop\\codecord\\codecordapi\\collabide\\collabide.server\\hubs\\editorhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D915410E-368A-A817-C4E5-259D397ECE50}|CollabIDE.Server\\CollabIDE.Server.csproj|solutionrelative:collabide.server\\hubs\\editorhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B35BF07-C168-B1FE-46FA-EBD29EFCFEE7}|CollabIDE.Client\\CollabIDE.Client.csproj|c:\\users\\nuri\\desktop\\codecord\\codecordapi\\collabide\\collabide.client\\app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B35BF07-C168-B1FE-46FA-EBD29EFCFEE7}|CollabIDE.Client\\CollabIDE.Client.csproj|solutionrelative:collabide.client\\app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D915410E-368A-A817-C4E5-259D397ECE50}|CollabIDE.Server\\CollabIDE.Server.csproj|c:\\users\\nuri\\desktop\\codecord\\codecordapi\\collabide\\collabide.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D915410E-368A-A817-C4E5-259D397ECE50}|CollabIDE.Server\\CollabIDE.Server.csproj|solutionrelative:collabide.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 18,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{ca8cc5c7-0231-406a-95cd-aa5ed6ac0190}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{be4d7042-ba3f-11d2-840e-00c04f9902c1}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{9842f08a-884d-4136-9922-43d2b83db7c2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3822e751-eb69-4b0e-b301-595a9e4c74d5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "server_log.txt",
+              "DocumentMoniker": "C:\\Users\\Nuri\\Desktop\\CodeCord\\CodeCordApi\\CollabIDE\\CollabIDE.Server\\server_log.txt",
+              "RelativeDocumentMoniker": "CollabIDE.Server\\server_log.txt",
+              "ToolTip": "C:\\Users\\Nuri\\Desktop\\CodeCord\\CodeCordApi\\CollabIDE\\CollabIDE.Server\\server_log.txt",
+              "RelativeToolTip": "CollabIDE.Server\\server_log.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-02-26T03:26:26.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Nuri\\Desktop\\CodeCord\\CodeCordApi\\CollabIDE\\CollabIDE.Server\\appsettings.json",
+              "RelativeDocumentMoniker": "CollabIDE.Server\\appsettings.json",
+              "ToolTip": "C:\\Users\\Nuri\\Desktop\\CodeCord\\CodeCordApi\\CollabIDE\\CollabIDE.Server\\appsettings.json",
+              "RelativeToolTip": "CollabIDE.Server\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-26T03:26:10.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EditorHub.cs",
+              "DocumentMoniker": "C:\\Users\\Nuri\\Desktop\\CodeCord\\CodeCordApi\\CollabIDE\\CollabIDE.Server\\Hubs\\EditorHub.cs",
+              "RelativeDocumentMoniker": "CollabIDE.Server\\Hubs\\EditorHub.cs",
+              "ToolTip": "C:\\Users\\Nuri\\Desktop\\CodeCord\\CodeCordApi\\CollabIDE\\CollabIDE.Server\\Hubs\\EditorHub.cs",
+              "RelativeToolTip": "CollabIDE.Server\\Hubs\\EditorHub.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T03:25:59.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Nuri\\Desktop\\CodeCord\\CodeCordApi\\CollabIDE\\CollabIDE.Client\\App.axaml.cs",
+              "RelativeDocumentMoniker": "CollabIDE.Client\\App.axaml.cs",
+              "ToolTip": "C:\\Users\\Nuri\\Desktop\\CodeCord\\CodeCordApi\\CollabIDE\\CollabIDE.Client\\App.axaml.cs",
+              "RelativeToolTip": "CollabIDE.Client\\App.axaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T03:06:52.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\Nuri\\Desktop\\CodeCord\\CodeCordApi\\CollabIDE\\CollabIDE.Client\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "CollabIDE.Client\\MainWindow.axaml",
+              "ToolTip": "C:\\Users\\Nuri\\Desktop\\CodeCord\\CodeCordApi\\CollabIDE\\CollabIDE.Client\\MainWindow.axaml",
+              "RelativeToolTip": "CollabIDE.Client\\MainWindow.axaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-26T03:08:17.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Nuri\\Desktop\\CodeCord\\CodeCordApi\\CollabIDE\\CollabIDE.Server\\Program.cs",
+              "RelativeDocumentMoniker": "CollabIDE.Server\\Program.cs",
+              "ToolTip": "C:\\Users\\Nuri\\Desktop\\CodeCord\\CodeCordApi\\CollabIDE\\CollabIDE.Server\\Program.cs",
+              "RelativeToolTip": "CollabIDE.Server\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAmwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T02:59:13.767Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 2755,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

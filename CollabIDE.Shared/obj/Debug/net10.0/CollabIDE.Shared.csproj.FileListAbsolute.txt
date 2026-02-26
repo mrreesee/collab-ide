@@ -1,0 +1,11 @@
+C:\Users\Nuri\Desktop\CodeCord\CodeCordApi\CollabIDE\CollabIDE.Shared\bin\Debug\net10.0\CollabIDE.Shared.deps.json
+C:\Users\Nuri\Desktop\CodeCord\CodeCordApi\CollabIDE\CollabIDE.Shared\bin\Debug\net10.0\CollabIDE.Shared.dll
+C:\Users\Nuri\Desktop\CodeCord\CodeCordApi\CollabIDE\CollabIDE.Shared\bin\Debug\net10.0\CollabIDE.Shared.pdb
+C:\Users\Nuri\Desktop\CodeCord\CodeCordApi\CollabIDE\CollabIDE.Shared\obj\Debug\net10.0\CollabIDE.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nuri\Desktop\CodeCord\CodeCordApi\CollabIDE\CollabIDE.Shared\obj\Debug\net10.0\CollabIDE.Shared.AssemblyInfoInputs.cache
+C:\Users\Nuri\Desktop\CodeCord\CodeCordApi\CollabIDE\CollabIDE.Shared\obj\Debug\net10.0\CollabIDE.Shared.AssemblyInfo.cs
+C:\Users\Nuri\Desktop\CodeCord\CodeCordApi\CollabIDE\CollabIDE.Shared\obj\Debug\net10.0\CollabIDE.Shared.csproj.CoreCompileInputs.cache
+C:\Users\Nuri\Desktop\CodeCord\CodeCordApi\CollabIDE\CollabIDE.Shared\obj\Debug\net10.0\CollabIDE.Shared.dll
+C:\Users\Nuri\Desktop\CodeCord\CodeCordApi\CollabIDE\CollabIDE.Shared\obj\Debug\net10.0\refint\CollabIDE.Shared.dll
+C:\Users\Nuri\Desktop\CodeCord\CodeCordApi\CollabIDE\CollabIDE.Shared\obj\Debug\net10.0\CollabIDE.Shared.pdb
+C:\Users\Nuri\Desktop\CodeCord\CodeCordApi\CollabIDE\CollabIDE.Shared\obj\Debug\net10.0\ref\CollabIDE.Shared.dll

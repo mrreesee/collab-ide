@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "CollabIDE.Client\\CollabIDE.Client.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "CollabIDE.Server\\CollabIDE.Server.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

@@ -1,0 +1,124 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:AvaloniaEdit="clr-namespace:AvaloniaEdit;assembly=AvaloniaEdit"
+        xmlns:shared="clr-namespace:CollabIDE.Shared;assembly=CollabIDE.Shared"
+        xmlns:local="clr-namespace:CollabIDE.Client"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="1200" d:DesignHeight="800"
+        x:Class="CollabIDE.Client.MainWindow"
+        x:DataType="local:MainWindow"
+        Title="CollabIDE - Professional Edition"
+        RequestedThemeVariant="Dark"
+        Background="#1E1E1E"
+        FontFamily="Segoe UI, Inter, sans-serif">
+
+    <Window.Styles>
+        <Style Selector="Menu">
+            <Setter Property="Background" Value="#252526"/>
+            <Setter Property="Foreground" Value="#CCCCCC"/>
+        </Style>
+        <Style Selector="MenuItem">
+            <Setter Property="FontSize" Value="12"/>
+        </Style>
+    </Window.Styles>
+
+    <DockPanel>
+        <!-- ÜST MENÜ ÇUBUĞU -->
+        <Menu DockPanel.Dock="Top">
+            <MenuItem Header="_Dosya">
+                <MenuItem Header="Yeni Proje" Click="NewProject_Click" InputGesture="Ctrl+Shift+N"/>
+                <MenuItem Header="Yeni Dosya" Click="NewFile_Click" InputGesture="Ctrl+N"/>
+                <Separator/>
+                <MenuItem Header="Dosya Aç..." Click="OpenFile_Click" InputGesture="Ctrl+O"/>
+                <MenuItem Header="Klasör Aç..." Click="OpenFolder_Click" InputGesture="Ctrl+Shift+O"/>
+                <Separator/>
+                <MenuItem Header="Kaydet" Click="SaveFile_Click" InputGesture="Ctrl+S"/>
+                <Separator/>
+                <MenuItem Header="Çıkış" Click="Exit_Click"/>
+            </MenuItem>
+            <MenuItem Header="_Görünüm">
+                <MenuItem Header="Yan Paneli Göster/Gizle" Click="ToggleSidebar_Click" InputGesture="Ctrl+B"/>
+                <MenuItem Header="Kullanıcı Listesini Göster/Gizle" Click="ToggleUserList_Click" InputGesture="Ctrl+J"/>
+                <Separator/>
+                <MenuItem Header="Yakınlaştır (+)" Click="ZoomIn_Click" InputGesture="Ctrl+OemPlus"/>
+                <MenuItem Header="Uzaklaştır (-)" Click="ZoomOut_Click" InputGesture="Ctrl+OemMinus"/>
+                <MenuItem Header="Yazı Tipini Sıfırla" Click="ResetZoom_Click"/>
+                <Separator/>
+                <MenuItem Header="Yazı Tipi Seç">
+                    <MenuItem Header="Consolas (Varsayılan)" Click="ChangeFont_Click" CommandParameter="Consolas"/>
+                    <MenuItem Header="Courier New" Click="ChangeFont_Click" CommandParameter="Courier New"/>
+                    <MenuItem Header="Lucida Console" Click="ChangeFont_Click" CommandParameter="Lucida Console"/>
+                    <MenuItem Header="Cascadia Code" Click="ChangeFont_Click" CommandParameter="Cascadia Code"/>
+                    <MenuItem Header="Fira Code" Click="ChangeFont_Click" CommandParameter="Fira Code"/>
+                    <MenuItem Header="JetBrains Mono" Click="ChangeFont_Click" CommandParameter="JetBrains Mono"/>
+                    <Separator/>
+                    <MenuItem Header="Segoe UI" Click="ChangeFont_Click" CommandParameter="Segoe UI"/>
+                    <MenuItem Header="Arial" Click="ChangeFont_Click" CommandParameter="Arial"/>
+                    <MenuItem Header="Verdana" Click="ChangeFont_Click" CommandParameter="Verdana"/>
+                    <MenuItem Header="Tahoma" Click="ChangeFont_Click" CommandParameter="Tahoma"/>
+                    <MenuItem Header="Trebuchet MS" Click="ChangeFont_Click" CommandParameter="Trebuchet MS"/>
+                    <MenuItem Header="Times New Roman" Click="ChangeFont_Click" CommandParameter="Times New Roman"/>
+                    <MenuItem Header="Georgia" Click="ChangeFont_Click" CommandParameter="Georgia"/>
+                    <MenuItem Header="Palatino Linotype" Click="ChangeFont_Click" CommandParameter="Palatino Linotype"/>
+                    <MenuItem Header="Impact" Click="ChangeFont_Click" CommandParameter="Impact"/>
+                    <MenuItem Header="Comic Sans MS" Click="ChangeFont_Click" CommandParameter="Comic Sans MS"/>
+                    <MenuItem Header="Lucida Sans Unicode" Click="ChangeFont_Click" CommandParameter="Lucida Sans Unicode"/>
+                    <MenuItem Header="Microsoft Sans Serif" Click="ChangeFont_Click" CommandParameter="Microsoft Sans Serif"/>
+                    <MenuItem Header="Sitka Text" Click="ChangeFont_Click" CommandParameter="Sitka Text"/>
+                    <MenuItem Header="Gabriola" Click="ChangeFont_Click" CommandParameter="Gabriola"/>
+                    <MenuItem Header="Ink Free" Click="ChangeFont_Click" CommandParameter="Ink Free"/>
+                </MenuItem>
+            </MenuItem>
+            <MenuItem Header="_Yardım">
+                <MenuItem Header="CollabIDE Hakkında" Click="About_Click"/>
+            </MenuItem>
+        </Menu>
+
+        <!-- ANA İÇERİK (GridSplitter yapısı korunuyor) -->
+        <Grid ColumnDefinitions="250, 4, *, 4, 220">
+            
+            <!-- SOL PANEL -->
+            <Border Grid.Column="0" Name="SidebarPanel" Background="#252526" BorderBrush="#3E3E42" BorderThickness="0,0,1,0">
+                <Grid RowDefinitions="Auto, Auto, *">
+                    <StackPanel Grid.Row="0" Margin="10" Spacing="8">
+                        <TextBox Name="RoomIdTextBox" Watermark="Oda Kodu" />
+                        <TextBox Name="UsernameTextBox" Watermark="Kullanıcı Adı" />
+                        <Button Name="JoinButton" Content="ODAYA KATIL" HorizontalAlignment="Stretch" Click="JoinButton_Click" />
+                    </StackPanel>
+                    <TextBlock Grid.Row="1" Text="EXPLORER" Margin="15,10,0,5" FontSize="11" FontWeight="Bold" Foreground="#858585"/>
+                    <TreeView Grid.Row="2" Name="FileTreeView" ItemsSource="{Binding FileNodes}" SelectionChanged="FileTreeView_SelectionChanged" Background="Transparent">
+                        <TreeView.ItemTemplate>
+                            <TreeDataTemplate ItemsSource="{Binding Children}">
+                                <StackPanel Orientation="Horizontal" Spacing="5">
+                                    <TextBlock Text="{Binding Icon}" Foreground="#DCA676"/>
+                                    <TextBlock Text="{Binding Name}" VerticalAlignment="Center" Foreground="#CCCCCC" FontSize="12"/>
+                                </StackPanel>
+                            </TreeDataTemplate>
+                        </TreeView.ItemTemplate>
+                    </TreeView>
+                </Grid>
+            </Border>
+
+            <GridSplitter Grid.Column="1" Width="4" Background="#3E3E42" IsVisible="{Binding #SidebarPanel.IsVisible}" />
+
+            <!-- EDİTÖR -->
+            <Grid Grid.Column="2" RowDefinitions="Auto, *">
+                <Border Grid.Row="0" Height="35" Background="#252526" BorderBrush="#1E1E1E" BorderThickness="0,0,0,1">
+                    <TextBlock Name="ActiveFileTextBlock" Text="Hoş Geldiniz" VerticalAlignment="Center" Margin="15,0" FontSize="12" Foreground="#858585"/>
+                </Border>
+                <AvaloniaEdit:TextEditor Grid.Row="1" Name="EditorControl" ShowLineNumbers="True" SyntaxHighlighting="C#" Background="#1E1E1E" TextChanged="EditorControl_TextChanged" />
+            </Grid>
+
+            <GridSplitter Grid.Column="3" Width="4" Background="#3E3E42" IsVisible="{Binding #UserListPanel.IsVisible}" />
+
+            <!-- SAĞ PANEL -->
+            <Border Grid.Column="4" Name="UserListPanel" Background="#252526" BorderBrush="#3E3E42" BorderThickness="1,0,0,0">
+                <Grid RowDefinitions="Auto, *">
+                    <TextBlock Grid.Row="0" Text="AKTİF KULLANICILAR" Margin="15,10,0,5" FontSize="11" FontWeight="Bold" Foreground="#858585"/>
+                    <ListBox Grid.Row="1" Name="NotificationsListBox" Background="Transparent" BorderThickness="0" FontSize="11"/>
+                </Grid>
+            </Border>
+        </Grid>
+    </DockPanel>
+</Window>
